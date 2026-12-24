@@ -1,0 +1,6 @@
+{
+  "name": "pomelo",
+  "description": "Pomelo, a small 3D companion for Claude Code",
+  "owner": { "name": "Alcidespb24" },
+  "plugins": [{ "name": "pal", "source": "./" }]
+}
