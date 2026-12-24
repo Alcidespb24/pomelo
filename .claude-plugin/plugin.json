@@ -1,6 +1,7 @@
 {
   "name": "pal",
-  "version": "1.2.2",
+  "displayName": "Pomelo",
+  "version": "1.2.3",
   "description": "A small 3D companion beside the message box whose mood follows what the session does: failed tests, repeats, edits, your corrections, how full the context is.",
   "author": { "name": "Alcidespb24" },
   "repository": "https://github.com/Alcidespb24/pomelo",

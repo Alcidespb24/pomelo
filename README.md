@@ -61,9 +61,22 @@ In the desktop app: **+** next to the prompt box, **Plugins**, **Add marketplace
 | stressed | the same error after 4 edits, or several things keep failing |
 | spiraling | the same call and error 6 times, the same error after 6 edits, or two failing calls in turns |
 
+## Try it
+
+- **A failing test.** Ask Claude: `Run the tests and fix what fails.` Pomelo is focused while they run, confused when the same error comes back a third time, and relieved when they pass.
+- **A session that goes in circles.** When the same command keeps failing with the same error, click Pomelo or type `/pal`. The panel says what repeated and offers a message such as "Pause before the next edit..." with a button that puts it in your prompt box.
+- **Make it yours.** Type `/pal look fox`, then `/pal name Rio`.
+
 ## What it reads and keeps
 
-Pomelo watches the session's events on your machine and makes no network requests. It stores its name, character and corner setting, and keeps the session's moods with their reasons in the session itself.
+Pomelo runs on your machine and makes no network requests. It never blocks or changes a tool call or a prompt.
+
+| | |
+| --- | --- |
+| Reads | tool calls and their results, how full the context is, when a turn starts and ends, and your prompts, only to tell whether you corrected the work or asked for something risky |
+| Keeps in the session | the moods with their reasons and times, counts, short names of steps such as `npm run build` or `Edit cart.ts`, and hashes of errors and file paths; not your prompts, file contents or command output |
+| Keeps between sessions | its name, its character and whether it stays in its corner |
+| Changes | your prompt box, only when you click **Put in my prompt box**; it reads your draft to add the message after it |
 
 ## Turn it off
 
@@ -81,6 +94,10 @@ claude plugin test .
 `hooks/moods.ts` turns events into moods, `hooks/walker.ts` moves the small figure, `hooks/raster.ts` and `hooks/body.ts` draw it, `hooks/scene.ts` draws the panel's pictures, and `hooks/register.tsx` ties them together.
 
 Built and tested on Claude Code 2.1.357 on Windows. In the terminal the panel shows a text face in place of the scenes.
+
+## Help
+
+Questions and bugs: [open an issue](https://github.com/Alcidespb24/pomelo/issues).
 
 ## License
 
